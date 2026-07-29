@@ -20,3 +20,4 @@ Tools that are fundamentally command-line oriented are marked via `[CLI]`.
     ```bash
     vlc -I dummy input.wav ":sout=#transcode{acodec=mpga,ab=192}:std{dst=output.mp3,access=file}" vlc://quit
     ```
+- [FreePNGConvert](https://freepngconvert.com) - Free WebP to PNG converter — browser-based, no upload, private
