@@ -13,6 +13,7 @@ Tools that are fundamentally command-line oriented are marked via `[CLI]`.
 - [inkscape](https://inkscape.org) - Large support of different vector formats: `.svg`,`.emf`... and interface with bitmap formats. - Mostly GUI. - Has CLI support, see [1](https://inkscape.org/sk/doc/inkscape-man.html), example: `inkscape filename.svg --export-png=filename.png`
 
 ## Multimedia (Audio and Video)
+- [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) - Windows GUI tool that extracts 192 kbps MP3 audio from videos, with batch processing and an optional trim-before-extract editor.
 - [lame](https://man.cx/lame(1)) `[CLI]` - Create mp3 audio files - Example: `lame sample.wav sample.mp3`
 - [timidity](https://man.cx/timidity(1)) `[CLI]` - MIDI-to-WAVE converter and player - Example: `timidity -Ow name.mid`
 - [tuxguitar](https://sourceforge.net/projects/tuxguitar) - Support for `.gp5`,`.tuxguitar`, and exports to `.ly`,`.midi`,`.xml`... - GUI import/export via `File` menu. - No documented CLI capabilities.
